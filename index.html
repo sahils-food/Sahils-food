@@ -1,0 +1,336 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahil&#39;s Food — Menu</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'hot-red': '#E61C24',
+        'on-hot-red': '#020202',
+        'chili-orange': '#FF5A00',
+        'on-chili-orange': '#121212',
+        'neon-yellow': '#F5FF00',
+        'on-neon-yellow': '#121212',
+        'whatsapp': '#25D366',
+        'on-whatsapp': '#052E16',
+        'primary': '#C00015',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#690006',
+        'on-primary-container': '#FFDAD6',
+        'secondary': '#FF5A00',
+        'on-secondary': '#121212',
+        'secondary-container': '#5B1B00',
+        'on-secondary-container': '#FFDBCF',
+        'accent': '#F5FF00',
+        'on-accent': '#121212',
+        'surface': '#121212',
+        'surface-container-low': '#1C1B1B',
+        'surface-container': '#262424',
+        'surface-container-high': '#313030',
+        'on-surface': '#FFFBFB',
+        'on-surface-variant': '#E5E2E1',
+        'outline': '#5F5E5E',
+        'outline-variant': '#313030',
+        'error': '#FF5449',
+        'on-error': '#410002',
+        'success': '#25D366',
+        'on-success': '#052E16',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Boogaloo"', 'sans-serif'],
+        'headline': ['"Boogaloo"', 'sans-serif'],
+        'title': ['"Capriola"', 'sans-serif'],
+        'body': ['"Capriola"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['18px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Boogaloo&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Capriola&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col max-w-md mx-auto bg-surface border-x border-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Shared Top Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b-2 border-outline-variant px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neon-yellow rounded">
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-hot-red text-on-hot-red border-2 border-neon-yellow -rotate-3 shadow-[2px_2px_0px_#F5FF00]">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">local_fire_department</span>
+        </span>
+        <div class="flex flex-col">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface leading-none">SAHIL&#39;S FOOD</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-chili-orange leading-none">BERHAMPORE • WB</span>
+        </div>
+      </a>
+      <a href="../location/Location.html" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-neon-yellow text-on-neon-yellow border-2 border-surface">
+        <span class="material-symbols-outlined text-body-sm" aria-hidden="true">bolt</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">OPEN 4:30PM</span>
+      </a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-gutter-lg px-page-margin py-gutter-md pb-gutter-xl">
+
+      <!-- Menu Header -->
+      <section class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h1 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-neon-yellow">
+            THE SPICE MENU
+          </h1>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded bg-surface-container text-neon-yellow border border-neon-yellow rotate-2">
+            FRESH STEAM
+          </span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+          Pick your pain level. Free extra red chutney if you finish a full plate without water.
+        </p>
+      </section>
+
+      <!-- Category Filter Chips -->
+      <section aria-label="Menu Categories" class="flex flex-wrap gap-gutter-sm">
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" data-filter="all" class="filter-btn inline-flex items-center justify-center min-h-[44px] px-gutter-md py-gutter-xs rounded-full bg-neon-yellow text-on-neon-yellow border-2 border-surface font-label">
+          <span data-design-text-token="label-md" class="font-label text-label-md">ALL</span>
+        </button>
+        <button data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter="steamed" class="filter-btn inline-flex items-center justify-center min-h-[44px] px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface border-2 border-outline font-label">
+          <span data-design-text-token="label-md" class="font-label text-label-md">STEAMED</span>
+        </button>
+        <button data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter="kurkure" class="filter-btn inline-flex items-center justify-center min-h-[44px] px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface border-2 border-outline font-label">
+          <span data-design-text-token="label-md" class="font-label text-label-md">KURKURE</span>
+        </button>
+        <button data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter="noodles" class="filter-btn inline-flex items-center justify-center min-h-[44px] px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface border-2 border-outline font-label">
+          <span data-design-text-token="label-md" class="font-label text-label-md">NOODLES</span>
+        </button>
+      </section>
+
+      <!-- Menu List -->
+      <section class="flex flex-col gap-gutter-md" id="menu-list">
+
+        <!-- Item 1 -->
+        <article data-category="steamed" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item bg-surface-container-low rounded-lg border-2 border-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex gap-gutter-md items-start">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTJuH2vnB16HQuGI2jFHL4Uvlvkln8jYw5DyTGxihYXUkLO0wuOvTVHEeteIthmmzMSyljvCXmjT3DFTX7_1EwSOwn4aausIO1v4b73Rsvy61jfJ6wClaO85vkicPBSkzKJgNsJuGPTVQ3Zrw7Tu6GbB79jQPlkRzYxaUJeJVUeVtoo_fTN6QThqY5jhxNHNt9ClNd8-l913xgBnQhxynKIpK7bnCMrwDHIebPaZzRvFvhzjl5NWnTZUYeYF_y" alt="Volcano Chicken Momos" class="w-24 h-24 rounded-md object-cover border-2 border-hot-red shrink-0">
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <div class="flex items-start justify-between gap-gutter-xs">
+                <h2 data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface leading-tight">Volcano Chicken Momos</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded bg-neon-yellow text-on-neon-yellow tabular-nums shrink-0">₹90</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">8 juicy pcs steamed with Sahil&#39;s signature Bhut Jolokia red chutney.</p>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between gap-gutter-sm border-t border-outline-variant pt-gutter-sm">
+            <div class="flex items-center gap-gutter-xs text-error">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">local_fire_department</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">SPICE 5/5 • RONA MODE</span>
+            </div>
+            <button type="button" data-item="Volcano Chicken Momos" data-price="90" class="add-to-cart-btn inline-flex items-center justify-center min-h-[44px] px-gutter-md rounded-full bg-primary text-on-primary border-2 border-neon-yellow font-headline">
+              <span data-design-text-token="label-lg" class="font-headline text-label-lg">+ ADD</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Item 2 -->
+        <article data-category="kurkure" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item bg-surface-container-low rounded-lg border-2 border-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex gap-gutter-md items-start">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCatO9uH185AF0dMMwit_2Ypf2kWGBOSbAkiuQyJfUuXLJGKkwwzZib3eqYBT8Za8xOEhVutph6gUF_1LdIxUo_70fHtUMS9hLLsp8eEWYoMHTcNArTNOK_KK_mEQzh_vbOD9dtb1FIlRVnQyoyCdppXvTTwt7F4IZ-zfsM-fOHhnfd5YDFWofv4UzQLAniIDbaW9diwEcsLjiJBojdhIUHPy_kZ6Rtim8aSNRMxVv8E8DFWqh1BZaTzc0DJg" alt="Kurkure Peri-Peri Momos" class="w-24 h-24 rounded-md object-cover border-2 border-chili-orange shrink-0">
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <div class="flex items-start justify-between gap-gutter-xs">
+                <h2 data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface leading-tight">Kurkure Peri-Peri Momos</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded bg-neon-yellow text-on-neon-yellow tabular-nums shrink-0">₹100</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">6 extra-crunchy fried momos dusted in spicy peri-peri &amp; garlic mayo.</p>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between gap-gutter-sm border-t border-outline-variant pt-gutter-sm">
+            <div class="flex items-center gap-gutter-xs text-chili-orange">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">local_fire_department</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">SPICE 4/5 • TEKHA AF</span>
+            </div>
+            <button type="button" data-item="Kurkure Peri-Peri Momos" data-price="100" class="add-to-cart-btn inline-flex items-center justify-center min-h-[44px] px-gutter-md rounded-full bg-primary text-on-primary border-2 border-neon-yellow font-headline">
+              <span data-design-text-token="label-lg" class="font-headline text-label-lg">+ ADD</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Item 3 -->
+        <article data-category="steamed" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item bg-surface-container-low rounded-lg border-2 border-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex gap-gutter-md items-start">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAemBQz9bGmZsZF100P9YXw0bCkXd1RBpSbqogGieG9gYnf3Sk1NqL3dAoW4p7Alzvdz8tyGbw7E8QAg4lDG13d0vUY44RRhblMpahkKea0rorXjhAKoOFk8K0lYxcacNpLK9JYv6lz4amQ7sLXm7P8xl9Pzm-MFWhiSwcs_1FlthOApaL0RrtsKSBGCtVHX4q_mou_PqJy7pn89LbccP-PUiWR_yAodaQ8oFQVQEI6vgzck1dBeyI3_Z2j9IdG" alt="Smoky Tandoori Paneer Momos" class="w-24 h-24 rounded-md object-cover border-2 border-neon-yellow shrink-0">
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <div class="flex items-start justify-between gap-gutter-xs">
+                <h2 data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface leading-tight">Tandoori Paneer Momos</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded bg-neon-yellow text-on-neon-yellow tabular-nums shrink-0">₹110</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-balance">8 veg paneer momos tossed in smoky chili-orange gravy &amp; lime.</p>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between gap-gutter-sm border-t border-outline-variant pt-gutter-sm">
+            <div class="flex items-center gap-gutter-xs text-neon-yellow">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">whatshot</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">SPICE 3/5 • STREET CLASSIC</span>
+            </div>
+            <button type="button" data-item="Tandoori Paneer Momos" data-price="110" class="add-to-cart-btn inline-flex items-center justify-center min-h-[44px] px-gutter-md rounded-full bg-primary text-on-primary border-2 border-neon-yellow font-headline">
+              <span data-design-text-token="label-lg" class="font-headline text-label-lg">+ ADD</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Item 4 -->
+        <article data-category="noodles" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item bg-surface-container-low rounded-lg border-2 border-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex gap-gutter-md items-start">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA16RBZ-lRBy_GGCn3BWVYDSyYRs5-PB6NAz9QBjlR1-mC_ALjnvdhGMnuJaVV4TeV3tjMMqlXvZ2Z1P9JkNqDBCbzQqMga8ZLyV4muqxqXoYhZfgv7ItKzEAbTdCQwr_iSb_NuCooJ2DXYoauoNEIIAyTimDxNdAjcYxf4P4ifz_-WdYtqXeZBc1jMZeiGQW9915rD5ZIQVBG94-P8Nn0k7KsvqSuMhosRYRXAeoDUaJ3DByYcySGXQItVQ4yO6Mg" alt="Chili Garlic Street Chowmein" class="w-24 h-24 rounded-md object-cover border-2 border-chili-orange shrink-0">
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <div class="flex items-start justify-between gap-gutter-xs">
+                <h2 data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface leading-tight">Chili Garlic Chowmein</h2>
+                <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded bg-neon-yellow text-on-neon-yellow tabular-nums shrink-0">₹80</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">High-flame wok noodles loaded with burnt garlic, green chilies &amp; soy.</p>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between gap-gutter-sm border-t border-outline-variant pt-gutter-sm">
+            <div class="flex items-center gap-gutter-xs text-chili-orange">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">local_fire_department</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">SPICE 4/5 • WOK HEAT</span>
+            </div>
+            <button type="button" data-item="Chili Garlic Chowmein" data-price="80" class="add-to-cart-btn inline-flex items-center justify-center min-h-[44px] px-gutter-md rounded-full bg-primary text-on-primary border-2 border-neon-yellow font-headline">
+              <span data-design-text-token="label-lg" class="font-headline text-label-lg">+ ADD</span>
+            </button>
+          </footer>
+        </article>
+
+      </section>
+
+      <!-- Live Plate Summary Bar -->
+      <div id="plate-bar" class="bg-surface-container rounded-lg border-2 border-neon-yellow p-gutter-md flex items-center justify-between gap-gutter-md shadow-[4px_4px_0px_#F5FF00]">
+        <div class="flex flex-col">
+          <span id="plate-count" data-design-text-token="label-md" class="font-label text-label-md text-neon-yellow tabular-nums">2 ITEMS • ₹190</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Ready for pickup or delivery</span>
+        </div>
+        <a href="../order/Order.html" class="inline-flex items-center justify-center min-h-[44px] px-gutter-md rounded-full bg-primary text-on-primary border-2 border-on-surface font-headline">
+          <span data-design-text-token="label-lg" class="font-headline text-label-lg">VIEW PLATE →</span>
+        </a>
+      </div>
+
+      <!-- WhatsApp Quick Order -->
+      <a href="https://wa.me/919876543210?text=Bhai%20menu%20se%20order%20karna%20hai!" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-sm rounded-full bg-whatsapp text-on-whatsapp border-2 border-on-surface shadow-[4px_4px_0px_#FFFBFB] font-headline">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+        <span data-design-text-token="label-lg" class="font-headline text-label-lg">ORDER ON WHATSAPP</span>
+      </a>
+
+    </main>
+
+    <!-- Shared Bottom Navigation -->
+    <nav aria-label="Primary Navigation" class="sticky bottom-0 z-30 bg-surface-container-low border-t-2 border-outline-variant grid grid-cols-4">
+      <a href="../home/Home.html" class="flex flex-col items-center justify-center min-h-[56px] py-gutter-xs text-on-surface-variant hover:text-on-surface">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">HOME</span>
+      </a>
+      <a href="../menu/Menu.html" aria-current="page" class="flex flex-col items-center justify-center min-h-[56px] py-gutter-xs text-neon-yellow border-t-2 border-neon-yellow -mt-[2px]">
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">restaurant_menu</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">MENU</span>
+      </a>
+      <a href="../order/Order.html" class="flex flex-col items-center justify-center min-h-[56px] py-gutter-xs text-on-surface-variant hover:text-on-surface">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">ORDER</span>
+      </a>
+      <a href="../location/Location.html" class="flex flex-col items-center justify-center min-h-[56px] py-gutter-xs text-on-surface-variant hover:text-on-surface">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">location_on</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">FIND US</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const items = document.querySelectorAll('.menu-item');
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const cat = btn.dataset.filter;
+          filterBtns.forEach((b) => {
+            const active = b === btn;
+            b.className = active
+              ? 'filter-btn inline-flex items-center justify-center min-h-[44px] px-gutter-md py-gutter-xs rounded-full bg-neon-yellow text-on-neon-yellow border-2 border-surface font-label'
+              : 'filter-btn inline-flex items-center justify-center min-h-[44px] px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface border-2 border-outline font-label';
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          items.forEach((card) => {
+            card.hidden = cat !== 'all' && card.dataset.category !== cat;
+          });
+        });
+      });
+
+      let count = 2;
+      let total = 190;
+      const plateCount = document.getElementById('plate-count');
+      document.querySelectorAll('.add-to-cart-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          count += 1;
+          total += Number(btn.dataset.price || 0);
+          plateCount.textContent = count + ' ITEMS • ₹' + total;
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
