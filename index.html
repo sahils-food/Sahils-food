@@ -674,8 +674,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       });
 
       document.getElementById('place-order-btn').addEventListener('click', () => {
-        document.getElementById('order-confirm').hidden = false;
-      });
+  const names = ['Volcano Chicken Momos','Kurkure Peri-Peri Momos','Tandoori Paneer Momos','Chili Garlic Chowmein'];
+  const lines = [];
+  let sub = 0;
+  qtys.forEach((q, i) => {
+    if (q > 0) { lines.push(q + ' x ' + names[i]); sub += q * prices[i]; }
+  });
+  if (!lines.length) { alert('Please add something to your plate first.'); return; }
+  const total = sub + 10;
+  const name = document.getElementById('cust-name').value;
+  const phone = document.getElementById('cust-phone').value;
+  const landmark = document.getElementById('cust-landmark').value;
+  const msg = 'New order\n' + lines.join('\n') + '\nTotal: Rs ' + total + '\nName: ' + name + '\nPhone: ' + phone + '\nLandmark: ' + landmark;
+  window.open('https://wa.me/919339429483?text=' + encodeURIComponent(msg), '_blank');
+});
     })();
   </script>
 
